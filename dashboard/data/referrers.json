@@ -2,8 +2,8 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 19,
-      "uniques": 16
+      "count": 20,
+      "uniques": 17
     },
     {
       "referrer": "search.brave.com",
@@ -11,20 +11,15 @@
       "uniques": 2
     },
     {
+      "referrer": "science.org",
+      "count": 3,
+      "uniques": 3
+    },
+    {
       "referrer": "kamikouchi-lab.github.io",
       "count": 2,
       "uniques": 2
-    },
-    {
-      "referrer": "science.org",
-      "count": 2,
-      "uniques": 2
-    },
-    {
-      "referrer": "Bing",
-      "count": 2,
-      "uniques": 1
     }
   ],
-  "last_updated": "2026-12-01T19:07:40Z"
+  "last_updated": "2026-12-03T00:19:57Z"
 }
