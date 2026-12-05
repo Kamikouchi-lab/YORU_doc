@@ -3,32 +3,14 @@
     {
       "path": "/Kamikouchi-lab/YORU",
       "title": "Overview",
-      "count": 40,
-      "uniques": 31
+      "count": 33,
+      "uniques": 24
     },
     {
       "path": "/Kamikouchi-lab/YORU/releases/tag/v1.1.2",
       "title": "/releases/tag/v1.1.2",
       "count": 2,
       "uniques": 2
-    },
-    {
-      "path": "/Kamikouchi-lab/YORU/blob/main/docs/imgs/title_movie.gif",
-      "title": "/blob/main/docs/imgs/title_movie.gif",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/Kamikouchi-lab/YORU/blob/main/logos/YORU_logo.png",
-      "title": "/blob/main/logos/YORU_logo.png",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/Kamikouchi-lab/YORU/blob/main/web/gui_home.html",
-      "title": "/blob/main/web/gui_home.html",
-      "count": 1,
-      "uniques": 1
     },
     {
       "path": "/Kamikouchi-lab/YORU/issues",
@@ -47,19 +29,7 @@
       "title": "/releases",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "path": "/Kamikouchi-lab/YORU/releases/tag/v2.0.0-beta.2",
-      "title": "/releases/tag/v2.0.0-beta.2",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/Kamikouchi-lab/YORU/tree/main/web",
-      "title": "/tree/main/web",
-      "count": 1,
-      "uniques": 1
     }
   ],
-  "last_updated": "2026-12-04T03:05:29Z"
+  "last_updated": "2026-12-05T10:36:37Z"
 }
