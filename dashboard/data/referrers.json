@@ -2,8 +2,8 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 19,
-      "uniques": 14
+      "count": 16,
+      "uniques": 12
     },
     {
       "referrer": "search.brave.com",
@@ -31,5 +31,5 @@
       "uniques": 1
     }
   ],
-  "last_updated": "2026-12-05T10:36:36Z"
+  "last_updated": "2026-12-06T10:16:04Z"
 }
