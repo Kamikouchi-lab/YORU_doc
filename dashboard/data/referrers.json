@@ -11,12 +11,12 @@
       "uniques": 1
     },
     {
-      "referrer": "science.org",
+      "referrer": "kamikouchi-lab.github.io",
       "count": 3,
       "uniques": 3
     },
     {
-      "referrer": "kamikouchi-lab.github.io",
+      "referrer": "science.org",
       "count": 2,
       "uniques": 2
     },
@@ -31,5 +31,5 @@
       "uniques": 1
     }
   ],
-  "last_updated": "2026-12-07T11:27:45Z"
+  "last_updated": "2026-12-08T13:07:10Z"
 }
