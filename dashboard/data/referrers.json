@@ -2,13 +2,13 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 14,
-      "uniques": 10
+      "count": 15,
+      "uniques": 11
     },
     {
       "referrer": "science.org",
-      "count": 8,
-      "uniques": 5
+      "count": 7,
+      "uniques": 4
     },
     {
       "referrer": "kamikouchi-lab.github.io",
@@ -26,5 +26,5 @@
       "uniques": 1
     }
   ],
-  "last_updated": "2026-12-15T21:34:05Z"
+  "last_updated": "2026-12-16T13:25:17Z"
 }
