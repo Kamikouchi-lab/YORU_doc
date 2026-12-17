@@ -3,8 +3,8 @@
     {
       "path": "/Kamikouchi-lab/YORU",
       "title": "Overview",
-      "count": 27,
-      "uniques": 19
+      "count": 20,
+      "uniques": 16
     },
     {
       "path": "/Kamikouchi-lab/YORU/releases/tag/v1.1.2",
@@ -37,5 +37,5 @@
       "uniques": 1
     }
   ],
-  "last_updated": "2026-12-16T13:25:17Z"
+  "last_updated": "2026-12-17T08:20:32Z"
 }
