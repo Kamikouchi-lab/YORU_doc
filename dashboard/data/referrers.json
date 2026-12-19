@@ -2,8 +2,8 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 9,
-      "uniques": 9
+      "count": 11,
+      "uniques": 10
     },
     {
       "referrer": "science.org",
@@ -16,5 +16,5 @@
       "uniques": 3
     }
   ],
-  "last_updated": "2026-12-18T08:07:09Z"
+  "last_updated": "2026-12-19T07:48:48Z"
 }
