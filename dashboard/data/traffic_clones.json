@@ -1,6 +1,6 @@
 {
-  "count": 65,
-  "uniques": 34,
+  "count": 48,
+  "uniques": 29,
   "history": [
     {
       "date": "2026-03-31",
@@ -1321,7 +1321,12 @@
       "date": "2026-12-19",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0,
+      "uniques": 0
     }
   ],
-  "last_updated": "2026-12-20T07:59:11Z"
+  "last_updated": "2026-12-21T08:47:09Z"
 }
