@@ -3,19 +3,49 @@
     {
       "path": "/Kamikouchi-lab/YORU",
       "title": "Overview",
-      "count": 25,
-      "uniques": 21
+      "count": 36,
+      "uniques": 28
     },
     {
       "path": "/Kamikouchi-lab/YORU/releases/tag/v1.1.2",
       "title": "/releases/tag/v1.1.2",
-      "count": 5,
+      "count": 7,
+      "uniques": 3
+    },
+    {
+      "path": "/Kamikouchi-lab/YORU/blob/main/logos/YORU_logo.png",
+      "title": "/blob/main/logos/YORU_logo.png",
+      "count": 3,
+      "uniques": 3
+    },
+    {
+      "path": "/Kamikouchi-lab/YORU/tree/main",
+      "title": "/tree/main",
+      "count": 3,
       "uniques": 2
     },
     {
-      "path": "/Kamikouchi-lab/YORU/releases/tag/v2.0.0-beta.4",
-      "title": "/releases/tag/v2.0.0-beta.4",
+      "path": "/Kamikouchi-lab/YORU/tree/main/test_data",
+      "title": "/tree/main/test_data",
+      "count": 3,
+      "uniques": 2
+    },
+    {
+      "path": "/Kamikouchi-lab/YORU/pulls",
+      "title": "/pulls",
       "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/Kamikouchi-lab/YORU/tree/main/test_data/labeled_frames",
+      "title": "/tree/main/test_data/labeled_frames",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/Kamikouchi-lab/YORU/actions",
+      "title": "/actions",
+      "count": 1,
       "uniques": 1
     },
     {
@@ -25,35 +55,11 @@
       "uniques": 1
     },
     {
-      "path": "/Kamikouchi-lab/YORU/blob/main/logos/YORU_logo.png",
-      "title": "/blob/main/logos/YORU_logo.png",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/Kamikouchi-lab/YORU/compare/v1.1.1...v1.1.2",
-      "title": "/compare/v1.1.1...v1.1.2",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/Kamikouchi-lab/YORU/issues",
-      "title": "/issues",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/Kamikouchi-lab/YORU/pulls",
-      "title": "/pulls",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/Kamikouchi-lab/YORU/tree/main/test_data",
-      "title": "/tree/main/test_data",
+      "path": "/Kamikouchi-lab/YORU/blob/main/test_data/labeled_frames/s2_cop_td_00008.png",
+      "title": "/blob/main/test_data/labeled_frames/s2_cop_td_00008.png",
       "count": 1,
       "uniques": 1
     }
   ],
-  "last_updated": "2026-12-24T08:45:29Z"
+  "last_updated": "2026-12-25T08:56:19Z"
 }
