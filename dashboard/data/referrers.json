@@ -11,7 +11,12 @@
       "uniques": 4
     },
     {
-      "referrer": "kamikouchi-lab.github.io",
+      "referrer": "4mp70waav3rqd.doubao.link",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "referrer": "search.brave.com",
       "count": 2,
       "uniques": 2
     },
@@ -19,7 +24,12 @@
       "referrer": "github.com",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "referrer": "kamikouchi-lab.github.io",
+      "count": 1,
+      "uniques": 1
     }
   ],
-  "last_updated": "2026-12-25T08:56:18Z"
+  "last_updated": "2026-12-26T08:35:01Z"
 }
