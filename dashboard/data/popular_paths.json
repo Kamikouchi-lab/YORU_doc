@@ -3,18 +3,18 @@
     {
       "path": "/Kamikouchi-lab/YORU",
       "title": "Overview",
-      "count": 39,
-      "uniques": 31
+      "count": 33,
+      "uniques": 29
     },
     {
       "path": "/Kamikouchi-lab/YORU/releases/tag/v1.1.2",
       "title": "/releases/tag/v1.1.2",
-      "count": 7,
-      "uniques": 3
+      "count": 6,
+      "uniques": 2
     },
     {
-      "path": "/Kamikouchi-lab/YORU/blob/main/logos/YORU_logo.png",
-      "title": "/blob/main/logos/YORU_logo.png",
+      "path": "/Kamikouchi-lab/YORU/pulls",
+      "title": "/pulls",
       "count": 3,
       "uniques": 3
     },
@@ -31,8 +31,8 @@
       "uniques": 2
     },
     {
-      "path": "/Kamikouchi-lab/YORU/pulls",
-      "title": "/pulls",
+      "path": "/Kamikouchi-lab/YORU/blob/main/logos/YORU_logo.png",
+      "title": "/blob/main/logos/YORU_logo.png",
       "count": 2,
       "uniques": 2
     },
@@ -49,17 +49,17 @@
       "uniques": 1
     },
     {
-      "path": "/Kamikouchi-lab/YORU/blob/main/YORU.yml",
-      "title": "/blob/main/YORU.yml",
-      "count": 1,
-      "uniques": 1
-    },
-    {
       "path": "/Kamikouchi-lab/YORU/blob/main/test_data/labeled_frames/s2_cop_td_00008.png",
       "title": "/blob/main/test_data/labeled_frames/s2_cop_td_00008.png",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "path": "/Kamikouchi-lab/YORU/blob/main/web/image/YORU_app.ai",
+      "title": "/blob/main/web/image/YORU_app.ai",
+      "count": 1,
+      "uniques": 1
     }
   ],
-  "last_updated": "2026-12-26T08:35:02Z"
+  "last_updated": "2026-12-27T08:43:51Z"
 }
