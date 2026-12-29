@@ -2,8 +2,8 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 16,
-      "uniques": 15
+      "count": 15,
+      "uniques": 14
     },
     {
       "referrer": "search.brave.com",
@@ -16,15 +16,20 @@
       "uniques": 2
     },
     {
-      "referrer": "github.com",
-      "count": 1,
+      "referrer": "science.org",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "referrer": "Bing",
+      "count": 2,
       "uniques": 1
     },
     {
-      "referrer": "science.org",
+      "referrer": "github.com",
       "count": 1,
       "uniques": 1
     }
   ],
-  "last_updated": "2026-12-28T09:42:48Z"
+  "last_updated": "2026-12-29T09:26:38Z"
 }
