@@ -2,13 +2,13 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 16,
-      "uniques": 15
+      "count": 15,
+      "uniques": 14
     },
     {
       "referrer": "search.brave.com",
-      "count": 3,
-      "uniques": 3
+      "count": 4,
+      "uniques": 4
     },
     {
       "referrer": "4mp70waav3rqd.doubao.link",
@@ -36,5 +36,5 @@
       "uniques": 1
     }
   ],
-  "last_updated": "2026-12-30T09:14:46Z"
+  "last_updated": "2026-12-31T09:18:43Z"
 }

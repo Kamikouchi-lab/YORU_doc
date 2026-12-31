@@ -3,8 +3,8 @@
     {
       "path": "/Kamikouchi-lab/YORU",
       "title": "Overview",
-      "count": 37,
-      "uniques": 32
+      "count": 35,
+      "uniques": 30
     },
     {
       "path": "/Kamikouchi-lab/YORU/releases/tag/v1.1.2",
@@ -43,6 +43,12 @@
       "uniques": 1
     },
     {
+      "path": "/Kamikouchi-lab/YORU/releases/tag/v2.0.0-beta.2",
+      "title": "/releases/tag/v2.0.0-beta.2",
+      "count": 2,
+      "uniques": 2
+    },
+    {
       "path": "/Kamikouchi-lab/YORU/tree/main/test_data/labeled_frames",
       "title": "/tree/main/test_data/labeled_frames",
       "count": 2,
@@ -53,13 +59,7 @@
       "title": "/actions",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "path": "/Kamikouchi-lab/YORU/blob/main/YORU.yml",
-      "title": "/blob/main/YORU.yml",
-      "count": 1,
-      "uniques": 1
     }
   ],
-  "last_updated": "2026-12-30T09:14:47Z"
+  "last_updated": "2026-12-31T09:18:43Z"
 }
