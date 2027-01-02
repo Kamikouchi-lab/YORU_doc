@@ -3,24 +3,18 @@
     {
       "path": "/Kamikouchi-lab/YORU",
       "title": "Overview",
-      "count": 38,
-      "uniques": 32
+      "count": 40,
+      "uniques": 34
     },
     {
       "path": "/Kamikouchi-lab/YORU/blob/main/logos/YORU_logo.png",
       "title": "/blob/main/logos/YORU_logo.png",
-      "count": 4,
-      "uniques": 4
+      "count": 7,
+      "uniques": 7
     },
     {
       "path": "/Kamikouchi-lab/YORU/tree/main",
       "title": "/tree/main",
-      "count": 3,
-      "uniques": 2
-    },
-    {
-      "path": "/Kamikouchi-lab/YORU/tree/main/test_data",
-      "title": "/tree/main/test_data",
       "count": 3,
       "uniques": 2
     },
@@ -49,6 +43,12 @@
       "uniques": 1
     },
     {
+      "path": "/Kamikouchi-lab/YORU/tree/main/test_data",
+      "title": "/tree/main/test_data",
+      "count": 2,
+      "uniques": 1
+    },
+    {
       "path": "/Kamikouchi-lab/YORU/tree/main/test_data/labeled_frames",
       "title": "/tree/main/test_data/labeled_frames",
       "count": 2,
@@ -61,5 +61,5 @@
       "uniques": 1
     }
   ],
-  "last_updated": "2027-01-01T09:40:46Z"
+  "last_updated": "2027-01-02T09:01:11Z"
 }
